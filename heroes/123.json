@@ -1,0 +1,11 @@
+{ 
+    "name":  "123",
+    "level": 42,
+    "canFly": false,
+    "powers": [
+        "Code Reading",
+        "Git Teleportation",
+        "Thought Refactoring",
+        "StackTrace Vision"
+    ]
+}
